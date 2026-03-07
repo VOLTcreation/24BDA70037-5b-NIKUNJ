@@ -1,13 +1,13 @@
 {
-  "name": "24bda70020-5b-prerna-gupta",
+  "name": "student-management",
   "version": "1.0.0",
+  "description": "Student CRUD App",
+  "main": "index.js",
   "type": "module",
   "scripts": {
     "start": "node index.js",
     "dev": "nodemon index.js"
   },
-  "description": "",
-  "main": "index.js",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^17.3.1",
@@ -17,8 +17,5 @@
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+  }
 }
